@@ -18,7 +18,8 @@ model of a single-user v1.
 ## Supported versions
 
 Loomux is pre-1.0. Only the **newest release** of each repository gets
-security fixes. A fix lands on `main` and ships in the next release; there
+security fixes, or `main` for a repository that hasn't made a release yet.
+A fix lands on `main` and ships in the next release; there
 are no backports to older versions, so upgrade to get it.
 
 | Repository | Supported |

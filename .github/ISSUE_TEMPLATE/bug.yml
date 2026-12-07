@@ -34,7 +34,7 @@ body:
     id: version
     attributes:
       label: Versions
-      description: This client's version, and the server's (what `GET /api/v1/version` answers).
+      description: The server's (what `GET /api/v1/version` answers, or the image tag) and this client's (`loomux version` for the terminal client). Write "unknown" for one you can't find.
       placeholder: "server 0.4.0 (web 0.3.39)"
     validations:
       required: true

@@ -37,7 +37,7 @@ says (its **Security** tab); the default for every Loomux repository is
 
 - Each repository's README says how to build it, and its CI workflows
   (`.github/workflows/`) show the checks a pull request must pass. Keep
-  them green: every merge to `main` is released.
+  them green: releases are cut from `main`.
 - **One change per pull request**, small enough to review in one
   sitting. Say what it fixes or adds and how you tested it.
 - A change users would notice adds a changelog fragment,
