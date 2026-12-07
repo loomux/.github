@@ -29,7 +29,9 @@ merged. Loomux is single-user by design for now.
 ## Security problems
 
 Don't report a vulnerability in a public issue, pull request or
-discussion. Follow the repository's `SECURITY.md`.
+discussion. Report it privately as the repository's security policy
+says (its **Security** tab); the default for every Loomux repository is
+[`SECURITY.md`](https://github.com/loomux/.github/blob/main/SECURITY.md).
 
 ## Making a change
 
